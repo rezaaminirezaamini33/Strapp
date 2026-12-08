@@ -42,9 +42,6 @@ if con2.button(label="ثبت"):
     elif state.reach > 200 - state.target :
         state.hakem_new_score = ((-1)*state.target)
         state.other_new_score = state.reach
-        print(state.reach)
-        print(state.hakem_new_score)
-        print(state.other_new_score)
     else:
         state.hakem_new_score = 200 - state.reach
         state.other_new_score = state.reach
